@@ -37,4 +37,4 @@ Orig Gr Select f:(Original-Group Selected filter)	|When you finish in MEGA of cl
 The next 5 columns	|will help you parse this information back to this Excel file.
 Next 5 columns: MEGA, MEGA name, MEGAselect,AccNandStrainName:Formulas.	|You can copy from here and paste by value or content only into the corresponding initial columns of this Excel sheet.
 	
-	The rest of the columns are used to generate the file you need to submit the sequences to GenBank, or just to keep track of the primers used to generate each fragment.
+The rest of the columns are used to generate the file you need to submit the sequences to GenBank, or just to keep track of the primers used to generate each fragment.
