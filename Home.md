@@ -3,4 +3,4 @@ With the aim of classifying HEV sequences at subtype level [(Vina-Rodriguez, 201
 
 This MA is maintained in fasta format and analysed in MEGA 6. The sequences here are only identified with the GenBank Accession ID. 
 
-All other related information is maintained in the workbook [HEVsubtypingMEGAut.xlsm](https://github.com/qPCR4vir/HEV/blob/master/data/HEVsubtypingMEGAut.xlsm) which is described here. 
+All other related information is maintained in the workbook [HEVsubtypingMEGAut.xlsm](https://github.com/qPCR4vir/HEV/blob/master/data/HEVsubtypingMEGAut.xlsm) which is [described here](https://github.com/qPCR4vir/HEV/wiki/HEVsubtypingMEGAut). 
