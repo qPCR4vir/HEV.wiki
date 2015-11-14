@@ -3,3 +3,5 @@
  [Genomic regions](https://github.com/qPCR4vir/HEV/wiki/Genomic-regions-management.)
 
  [Strain data](https://github.com/qPCR4vir/HEV/wiki/Data)
+
+ [Quick Guide of use](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use)
