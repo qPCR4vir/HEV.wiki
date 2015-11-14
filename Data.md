@@ -3,15 +3,15 @@ Ideally will **be contributed by the original authors!**
 
 Column |	Description	
 ----|-----
-MEGA name:|	Have to exactly coincide with the sequence name in MEGA. Very helpfully if just the GenBank Accession ID. Repeated names are automatically colored (usually an error).
-Tab-Pub: | Is a filter with the genotype or, for example: **e**  --> some error, exclude this row from analysis. **n**  --> new, empty row, with the formats and formulas ready to use. (Provided as a place where you can add your new data) **no**  --> the sequence have not been (yet) included in the alignment.
-Strain name:| Contain the strain or isolate name. Take care to consistently enter the same name for all the sequences belonging to the same strain/isolate. In some few case there is know the strain and the isolate name: in these case the isolate name is written in the Isolate column.Repeated names are automatically colored (NOT an error).
-Isolate name:	| It will be combined with the strain name in the Table column “Strain name / isolate”
-Country:	|The country of the institution where the sequences were obtained
-Country cod:	|The country of the Origin of the strain. The 3-letter country code after ISO 3166-1 alpha-3.
-Continent:	|The continent of the Origin of the strain.
-Region:two columns|	The region of the Origin of the strain. The first column is inserted in the seq. Label and could be just the initials of the second, but the second could be a more detalied location
-First_nt:	|Position of the first nt in “Burma”coordinates. Initialy to be manually enter but can be calculate if the position in the alignment is know.
+MEGA name: 	(A)|	Have to exactly coincide with the sequence name in MEGA. Very helpfully if just the GenBank Accession ID. Repeated names are automatically colored (usually an error).
+Tab-Pub: 	(B)| Is a filter with the genotype or, for example: **e**  --> some error, exclude this row from analysis. **n**  --> new, empty row, with the formats and formulas ready to use. (Provided as a place where you can add your new data) **no**  --> the sequence have not been (yet) included in the alignment.
+Strain name: 	(F)| Contain the strain or isolate name. Take care to consistently enter the same name for all the sequences belonging to the same strain/isolate. In some few case there is know the strain and the isolate name: in these case the isolate name is written in the Isolate column.Repeated names are automatically colored (NOT an error).
+Isolate: 	(G)| It will be combined with the strain name in the Table column “Strain name / isolate”
+Country:	(H)|The country of the institution where the sequences were obtained
+Country cod:	(I)|The country of the Origin of the strain. The 3-letter country code after ISO 3166-1 alpha-3.
+Continent:	(J)|The continent of the Origin of the strain.
+Region:two columns (K,L)|	The region of the Origin of the strain. The first column is inserted in the seq. Label and could be just the initials of the second, but the second could be a more detalied location
+First_nt:	(S)|Position of the first nt in “Burma”coordinates. Initialy to be manually enter but can be calculate if the position in the alignment is know.
 Length:	|
 	
 ## Others columns: mostly formulas or results of phylogenetic analysis or just filters	
