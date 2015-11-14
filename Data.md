@@ -4,7 +4,7 @@ Ideally will **be contributed by the original authors!**
 Column |	Description	
 ----|-----
 MEGA name: 	(A)|	Have to exactly coincide with the sequence name in MEGA. Very helpfully if just the GenBank Accession ID. Repeated names are automatically colored (usually an error).
-Tab-Pub: 	(B)| Is a filter with the genotype or, for example: **e**  --> some error, exclude this row from analysis. **n**  --> new, empty row, with the formats and formulas ready to use. (Provided as a place where you can add your new data) **no**  --> the sequence have not been (yet) included in the alignment.
+Tab-Pub: 	(B)| Is a filter with the genotype or, for example: **e**  --> some error (artificial, artifact, patents, etc), exclude this row from analysis. **c** -->clones, cells. **n**  --> new, empty row, with the formats and formulas ready to use. (Provided as a place where you can add your new data). **no**  --> the sequence have not been (yet) included in the alignment. **o** -->other HEV variants, possible not zoonotic
 Strain name: 	(F)| Contain the strain or isolate name. Take care to consistently enter the same name for all the sequences belonging to the same strain/isolate. In some few case there is know the strain and the isolate name: in these case the isolate name is written in the Isolate column.Repeated names are automatically colored (NOT an error).
 Isolate: 	(G)| It will be combined with the strain name in the Table column “Strain name / isolate”
 Country:	(H)|The country of the institution where the sequences were obtained
