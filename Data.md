@@ -13,7 +13,7 @@ Continent:	(J)|The continent of the Origin of the strain.
 Region:two columns (K,L)|	The region of the Origin of the strain. The first column is inserted in the seq. Label and could be just the initials of the second, but the second could be a more detailed location
 Host (M), Source (N)| source of the isolation
 Y (O), M (P), D (Q)| year, month an day of sampling
-Inst (R) | Institution authoring the isolation. Currently only [German institutions](). Contribution about others will be appreciated.
+Inst (R) | Institution authoring the isolation. Currently only [German institutions](https://github.com/qPCR4vir/HEV/wiki/Institutions-abr.). Contribution about others will be appreciated.
 First_nt:	(S)|Position of the first nt in “Burma”coordinates. Initialy to be manually enter but can be calculate if the position in the alignment is know.
 Length:	|
 	
