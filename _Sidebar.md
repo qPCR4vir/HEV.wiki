@@ -1,5 +1,5 @@
 ## [alignment]()
 ## [auxiliary workbook](https://github.com/qPCR4vir/HEV/wiki/HEVsubtypingMEGAut)
- [Regions](https://github.com/qPCR4vir/HEV/wiki/Genomic-regions-management.)
+ [Genomic regions](https://github.com/qPCR4vir/HEV/wiki/Genomic-regions-management.)
 
  [Strain data](https://github.com/qPCR4vir/HEV/wiki/Data)
