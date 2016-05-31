@@ -1,4 +1,4 @@
-gui.py is a Python script that will help you select and add sequences with a few clicks and an internet conexion.
+gui.py is a Python script that will help you select and add sequences with a few clicks and an internet connection.
 
 Prerequisite: python 3 with biopython installed in your machine. None of them need Admin permissions and are free to download.
 
@@ -11,7 +11,7 @@ Launch gui.py.
 
 ![HEV gui.py](https://github.com/qPCR4vir/HEV/blob/master/data/python/HEV.gui.py.png)
 
-You will be presented with a window with three columns for IDs where you can copy, paste or delete IDs. At the top of each list you find a **Load** button that will ask for a file with ID and will ADD the ID to the list. At the bottom of each column you have three buttons: **clear**, **save**, and **get**. 
+You will be presented with a window with three columns for IDs where you can cut, copy, paste, delete or edit IDs as you wish. At the top of each list you find a **Load** button that will ask for a file with ID and will ADD the ID to the list. At the bottom of each column you have three buttons: **clear**, **save**, and **get**. 
 - **clear** will ... clear the list. 
 - **save** will ask for a text file where you want to have a copy of the list. 
-- **get** will connect to the NCBI site, will Get from GenBank online the sequences corresponding to the list of IDs, will ask for a file to save the sequences in flat GenBank format (\*.gb) and will call the parser to generate a file in fasta format (\*.fasta) and a file with sequence information in CSV format (\*.csv)
+- **get** will connect to the NCBI site, will Get from GenBank online the sequences corresponding to the list of IDs, will ask for a file to save the sequences in flat GenBank format (\*.gb) and will call the parser to generate a file in fasta format (\*.fasta) and a file with sequence information in CSV format (\*.csv). The sequences are internally downloaded in chunks of 100 to avoid problems with the connection to the NCBI, but only one big *.gb file is created and parsed. If you first parsed an alignment and/or a BLAST file(in-line or off-line) it will try to locate the approximate coordinates of each sequence in the alignment and will add "'-'" at before and after the downloaded here sequence. This will help you to quickly (hopefully) manually align the sequences.
