@@ -73,6 +73,6 @@ Open RDP4, load your fasta alignment and hit **Run** for a first automatic explo
 
 - [KF303499 __](http://www.ncbi.nlm.nih.gov/nuccore/KF303499) (3a) - Hepatitis E virus .  , ,  .  Similar to AY753648 __ (3a) but with a very different region 6570-6768 (of the alignment). 
 
-- [DQ079631 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ079631) ( ) - Hepatitis E virus .  , ,  .  Similar to DQ0796 __ ( ) but with the region  - (of the alignment) more like AJ272108 __  ( ). 
+- [DQ079631 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ079631) (4i) - Hepatitis E virus .  , ,  .  Similar to DQ079628 __ ( ) but with the region  - (of the alignment) more like AJ272108 __  (4d). 
 
 - [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus .  , ,  .  Similar to  __ ( ) but with the region 1054-2014 (of the alignment) more like  __  ( ). 
