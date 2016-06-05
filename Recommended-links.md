@@ -1,0 +1,60 @@
+## For fast genotyping:
+NCBI BLAST based genotyping: http://www.ncbi.nlm.nih.gov/projects/genotyping/formpage.cgi
+
+Press button **Advanced** and select `Clear all` - the last item - from the **Select** drop list.
+
+If you want to use the sequences recommended in **[Proposed reference sequences for hepatitis E virus subtypes. Smith, Simmonds et al, 2016](http://jgv.microbiologyresearch.org/content/journal/jgv/10.1099/jgv.0.000393#tab2)**, copy the following list and paste it into the _Add/remove reference sequences as Accession|subtype_ text box:
+
+`M73218|1a
+D11092|1b
+X98292|1c
+AY230202|1d
+AY204877|1e
+JF443721|1f
+M74506|2a
+AF082843|3a
+AP003430|3b
+FJ705359|3c
+AB248521|3e
+AB369687|3f
+AF455784|3g
+JQ013794|3h
+FJ998008|3i
+AY115488|3j
+AB290312|3
+JQ953664|3
+AB369689|3
+AB290313|3
+EU360977|3
+KJ873911|3
+EU723513|3
+FJ906895|3ra
+KJ013415|3
+JQ013791|3
+AB197673|4a
+DQ279091|4b
+AB074915|4c
+AJ272108|4d
+AY723745|4e
+AB220974|4f
+AB108537|4g
+GU119961|4h
+DQ450072|4i
+AB369688|4
+AB573435|5a
+AB602441|6a
+AB856243|6
+KJ496143|7a
+KJ496144|7
+AF173231|2b
+AF173232|2b
+AY903950|2b
+AF296165|3d
+AF296166|3d
+AF296167|3d
+`
+The last 6 sequences are partial and in some situations you may want to exclude it.
+
+Now paste the sequence you want to subtype in FASTA format (or the Acc. Number) in the _Enter your query sequence as Accession/GI or FASTA_ text box and hit Subtype.
+
+You can [ask for more help](http://www.ncbi.nlm.nih.gov/projects/genotyping/help.html#reference)
