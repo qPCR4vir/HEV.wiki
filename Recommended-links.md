@@ -53,8 +53,9 @@ AF296165|3d
 AF296166|3d
 AF296167|3d
 `
+
 The last 6 sequences are partial and in some situations you may want to exclude it.
 
-Now paste the sequence you want to subtype in FASTA format (or the Acc. Number) in the _Enter your query sequence as Accession/GI or FASTA_ text box and hit Subtype.
+Now paste the sequence you want to subtype in FASTA format (or the Acc. Number) in the _Enter your query sequence as Accession/GI or FASTA_ text box and hit **Subtype**.
 
 You can [ask for more help](http://www.ncbi.nlm.nih.gov/projects/genotyping/help.html#reference)
