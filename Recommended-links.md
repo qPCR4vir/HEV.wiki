@@ -69,6 +69,10 @@ Open RDP4, load your fasta alignment and hit **Run** for a first automatic explo
 
 - [FJ426403 _swKOR-1_](http://www.ncbi.nlm.nih.gov/nuccore/FJ426403) (3a) - Hepatitis E virus.  South Korea, pig, 2007.  Have a very similar regions 1-2778 and 7404-7520 (of the alignment) like FJ426403 _swKOR-1_  (3a). 
 
-- [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus  isolate swKOR-1, complete genome.  , human,  .  Similar to M80581 _ _ ( ) but with the region 1054-2014 (of the alignment) more like D10330 __  ( ). 
+- [DQ450072 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ450072) ( ) - Hepatitis E virus .  , ,  .  Similar to AB3696 __ ( ) but with the region  - (of the alignment) more like GU188851 __  ( ). 
 
-- [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus  .  , human,  .  Have a very similar regions 1-2778 and 7404-7520 (of the alignment) like D10330 __  ( ). 
+- [KF303499 __](http://www.ncbi.nlm.nih.gov/nuccore/KF303499) ( ) - Hepatitis E virus .  , ,  .  Similar to KF3035 __ ( ) but with the region  - (of the alignment) more like ? __  ( ). 
+
+- [DQ079631 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ079631) ( ) - Hepatitis E virus .  , ,  .  Similar to DQ0796 __ ( ) but with the region  - (of the alignment) more like AJ272108 __  ( ). 
+
+- [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus .  , ,  .  Similar to  __ ( ) but with the region 1054-2014 (of the alignment) more like  __  ( ). 
