@@ -63,7 +63,12 @@ You can [ask for more help](http://www.ncbi.nlm.nih.gov/projects/genotyping/help
 ## Find recombinants
 Using [RDP4: Detection and analysis of recombination patterns in virus genomes. Darren et al, 2015](http://ve.oxfordjournals.org/content/1/1/vev003). Donwload and install [RDP4](http://web.cbio.uct.ac.za/~darren/rdp.html), read the manual.
 
-Open RDP4, load your fasta alignment and hit **Run** for a first automatic exploratory analysis of possible recombinants. This fast way I have found the following:
+Open RDP4, load your fasta alignment and hit **Run** for a first automatic exploratory analysis of possible recombinants. This fast way (may need revision!!) I have found the following:
 
 - [D11093 _Uigh179_](http://www.ncbi.nlm.nih.gov/nuccore/D11092) (1b) - Hepatitis E virus genomic RNA, complete genome. China, human, 1987.  Similar to M80581 _SAR-55_ (1b) but with the region 1054-2014 (of the alignment) more like D10330 _Burma_ (1a). 
 
+- [FJ426403 _swKOR-1_](http://www.ncbi.nlm.nih.gov/nuccore/FJ426403) (3a) - Hepatitis E virus.  South Korea, pig, 2007.  Have a very similar regions 1-2778 and 7404-7520 (of the alignment) like FJ426403 _swKOR-1_  (3a). 
+
+- [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus  isolate swKOR-1, complete genome.  , human,  .  Similar to M80581 _ _ ( ) but with the region 1054-2014 (of the alignment) more like D10330 __  ( ). 
+
+- [ __](http://www.ncbi.nlm.nih.gov/nuccore/) ( ) - Hepatitis E virus  .  , human,  .  Have a very similar regions 1-2778 and 7404-7520 (of the alignment) like D10330 __  ( ). 
