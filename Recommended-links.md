@@ -69,7 +69,7 @@ Open RDP4, load your fasta alignment and hit **Run** for a first automatic explo
 
 - [FJ426403 _swKOR-1_](http://www.ncbi.nlm.nih.gov/nuccore/FJ426403) (3a) - Hepatitis E virus.  South Korea, pig, 2007.  Have a very similar regions 1-2778 and 7404-7520 (of the alignment) like FJ426403 _swKOR-1_  (3a). 
 
-- [DQ450072 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ450072) ( ) - Hepatitis E virus .  , ,  .  Similar to AB3696 __ ( ) but with the region  - (of the alignment) more like GU188851 __  ( ). 
+- [DQ450072 __](http://www.ncbi.nlm.nih.gov/nuccore/DQ450072) (4i) - Hepatitis E virus .  , ,  .  Similar to AB369690 __ (4i) but with the region 2034-2726 (of the alignment) more like GU188851 __  (4h) and the region 4988-5428 (of the alignment) more like AB425831 __  (3b). 
 
 - [KF303499 __](http://www.ncbi.nlm.nih.gov/nuccore/KF303499) ( ) - Hepatitis E virus .  , ,  .  Similar to KF3035 __ ( ) but with the region  - (of the alignment) more like ? __  ( ). 
 
