@@ -59,3 +59,11 @@ The last 6 sequences are partial and in some situations you may want to exclude 
 Now paste the sequence you want to subtype in FASTA format (or the Acc. Number) in the _Enter your query sequence as Accession/GI or FASTA_ text box and hit **Subtype**.
 
 You can [ask for more help](http://www.ncbi.nlm.nih.gov/projects/genotyping/help.html#reference)
+
+## Find recombinants
+Using [RDP4: Detection and analysis of recombination patterns in virus genomes. Darren et al, 2015](http://ve.oxfordjournals.org/content/1/1/vev003). Donwload and install [RDP4](http://web.cbio.uct.ac.za/~darren/rdp.html), read the manual.
+
+Open RDP4, load your fasta alignment and hit **Run** for a first automatic exploratory analysis of possible recombinants. This fast way I have found the following:
+
+-[D11093](http://www.ncbi.nlm.nih.gov/nuccore/D11092) (1b) - Hepatitis E virus genomic RNA, complete genome. China, human, 1987.
+
