@@ -6,3 +6,4 @@
  [Strain data](https://github.com/qPCR4vir/HEV/wiki/Data)
 
  [Quick Guide of use](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use)
+#### [Fast genotyping](https://github.com/qPCR4vir/HEV/wiki/Recommended-links#for-fast-genotyping)
