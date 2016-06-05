@@ -65,5 +65,5 @@ Using [RDP4: Detection and analysis of recombination patterns in virus genomes. 
 
 Open RDP4, load your fasta alignment and hit **Run** for a first automatic exploratory analysis of possible recombinants. This fast way I have found the following:
 
--[D11093 __](http://www.ncbi.nlm.nih.gov/nuccore/D11092) (1b) - Hepatitis E virus genomic RNA, complete genome. China, human, 1987.  Similar to M80581 _SAR-55_ (1b) but with the region 1054-2014 (of the alignment) more like D10330 _Burma_ (1a). 
+-[D11093 _Uigh179_](http://www.ncbi.nlm.nih.gov/nuccore/D11092) (1b) - Hepatitis E virus genomic RNA, complete genome. China, human, 1987.  Similar to M80581 _SAR-55_ (1b) but with the region 1054-2014 (of the alignment) more like D10330 _Burma_ (1a). 
 
