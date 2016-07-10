@@ -60,7 +60,7 @@ AY230202 | Morocco | 1d.MAR.hum(*).1994 | 1d | 1d+ | 1d+ | 1d+ | 1d+ | 1d+
 AY204877 | T3 | 1e.TCD.hum(*).1983 | 1e | 1e+ | 1e+ | 1e+ | 1e+ | 1e+
 EU879119 | V0714305 | 1e.ETH.hum.UReg |  | 1e |  |  |  | 
 AY540115 | VH5_ORF2 | 1e.ESP.hum(*) |  |  |  |  |  | 1
-M74506 | Mexico / HEV(M) | 2a.MEX.Telixtac.mac-hum(*).1986 | 2 | 2a+ | 2a+ | 2a+ | 2a+ | 2a+
+M74506 | Mexico / HEV(M) | 2a.MEX.Telixtac. mac-hum(*).1986 | 2 | 2a+ | 2a+ | 2a+ | 2a+ | 2a+
 KF373757 | 51-12 | 3.DEU.hum.FIRA.2010 |  |  |  |  |  | 
 JN995562 | Oct1 | 3.SWE.hum.PEI |  |  |  |  |  | 
 JN995568 | Oct7 | 3.DEU.hum.PEI |  |  |  |  |  | 
@@ -423,7 +423,7 @@ JN995566 | Oct5 | 3i.SWE.hum.PEI |  |  |  |  | 3i |
 FJ998010 | RP1647 | 3i.DEU.RP.wb.RKI |  |  |  |  |  | 3i
 FJ998011 | RP1658 | 3i.DEU.RP.wb.RKI |  |  |  |  |  | 3i
 FJ998012 | RP1752 | 3i.DEU.RP.wb.RKI |  |  |  |  |  | 3i
-HE716853 | V1008053 | 3i.DEU.Nordrhein-Westfalen.hum.UReg.2010 |  | 3i-BB02 |  |  |  | 
+HE716853 | V1008053 | 3i.DEU.Nordrhein Westfalen.hum.UReg.2010 |  | 3i-BB02 |  |  |  | 
 KF303493 | wb104 | 3i.DEU.wb.JLUG.2008 |  |  |  |  |  | 
 KF303495 | wb118 | 3i.DEU.wb.JLUG.2008 |  |  |  |  |  | 
 KF303491 | wb119 | 3i.DEU.wb.JLUG.2008 |  |  |  |  |  | 
@@ -897,7 +897,7 @@ AJ889194 | GerWW | 3f.DEU.hum.UReg |  | 3f |  |  |  |
 AJ889195 | GerWW | 3f.DEU.hum.UReg |  |  |  |  |  | 3f
 AJ889196 | GerWW | 3f.DEU.hum.UReg |  |  |  |  |  | 3f
 AJ889197 | GerWW | 3f.DEU.hum.UReg |  |  |  |  |  | 3f
-FJ956757 | HEV_RKI | 3f.DEU.Berlin.hum.RKI.2005 | 3f | 3f+ | 3f+ | 3f+ | 3f+ | 3f+
+FJ956757 | HEV_RKI | 3f.DEU.Berlin .hum.RKI.2005 | 3f | 3f+ | 3f+ | 3f+ | 3f+ | 3f+
 KJ547592 | huFR_D | 3f.DEU.hum.FUH.2014 |  | 3ef |  |  |  | 
 KJ547593 | huFR_R / #1 | 3f.DEU.hum.FUH.2014 |  | 3ef |  |  |  | 
 JN995572 | Oct11 | 3f.SWE.hum.PEI |  |  |  |  | 3f | 
@@ -1105,7 +1105,7 @@ JF431042 | SI-P65 | 3k.SVN.pig |  | 3k |  |  |  |
 JF431023 | SI-P65 | 3k.SVN.pig.2004 |  |  |  |  |  | 3k
 HQ693753 | PT4-1 | 3a.CAN.hum |  |  |  |  |  | 3a
 HQ693754 | PT4-2 | 3a.CAN.hum |  |  |  |  |  | 3a
-KJ507955 | swSTHY12-VAS19/2003/CA | 3a.CAN.pig.2003 | 3a | 3a+ | 3a+ | 3a+ | 3a+ | 3a+
+KJ507955 | swSTHY12-VAS19 /2003/CA | 3a.CAN.pig.2003 | 3a | 3a+ | 3a+ | 3a+ | 3a+ | 3a+
 HQ446878 | CUB23-2008 | 3a.CUB.hum.2008 |  |  |  | 3a |  | 
 HQ446873 | CUB24-2008 | 3a.CUB.hum.2008 |  |  |  | 3a |  | 
 HQ446877 | CUB54-2008 | 3a.CUB.hum.2008 |  |  |  | 3a |  | 
@@ -1184,9 +1184,9 @@ KF303496 | wb121 | 3a.DEU.wb.JLUG.2008 |  |  |  |  |  | 3a
 KF303499 | WB122 | 3a.DEU.wb.JLUG.2008 |  |  |  |  | 3a+ | 3a+
 KF303498 | WB124 | 3a.DEU.wb.JLUG.2008 |  |  |  |  |  | 
 KF303500 | WB69 | 3a.DEU.wb.JLUG.2008 |  |  |  |  | 3a+ | 3a+
-FJ748527 | wbGER140 | 3a.DEU.BB,Potsdam.wb.FIRA |  |  |  |  |  | 3a
-FJ748529 | wbGER155 | 3a.DEU.BB,Potsdam.wb.FIRA |  | 3a |  |  |  | 
-FJ748528 | wbGER155 | 3a.DEU.BB,Potsdam.wb.FIRA |  |  |  |  |  | 3a
+FJ748527 | wbGER140 | 3a.DEU.BB, Potsdam.wb.FIRA |  |  |  |  |  | 3a
+FJ748529 | wbGER155 | 3a.DEU.BB, Potsdam.wb.FIRA |  | 3a |  |  |  | 
+FJ748528 | wbGER155 | 3a.DEU.BB, Potsdam.wb.FIRA |  |  |  |  |  | 3a
 EU718646 | HUN-006 | 3a.HUN.wb |  | 3a |  |  |  | 
 EF530675 | HUN-006 | 3a.HUN.wb |  |  |  |  |  | 3a
 EU718647 | HUN-007 | 3a.HUN.wb |  | 3a |  |  |  | 
@@ -1232,7 +1232,7 @@ KF513941 | HEV_EW414 | 3a.GBR.hum.2012 |  |  |  |  |  | 3a
 KF514097 | HEV_EW97 | 3a.GBR.hum.2006 |  |  |  |  |  | 3a
 HQ389543 | Kernow-C1 | 3a.UK.hum.2009 | 3a | 3a+ | 3a+ | 3a+ | 3a+ | 3a+
 HQ415969 | CC2009-1047 | 3b.CAN.hum |  |  |  |  |  | 3b
-KJ507956 | swSTHY42-VAS49/2003/CA | 3b.CAN.pig.2003 | 3b | 3+ | 3b+ | 3b+ | 3b+ | 3b+
+KJ507956 | swSTHY42-VAS49 /2003/CA | 3b.CAN.pig.2003 | 3b | 3+ | 3b+ | 3b+ | 3b+ | 3b+
 HM439285 | EChN22 | 3b.CHN.hum.2009 |  |  |  |  | 3b+ | 3b+
 FJ527832 | SAAS-JDY5 | 3b.CHN.Shang.pig.2007 | 3b | 3b+ | 3b+ | 3b+ | 3b+ | 3b+
 AB369691 | E097-OSA05C | 3b.JPN.Osaka.hum.2005 | 3b | 3b+ | 3b+ | 3b+ | 3b+ | 3b+
@@ -1319,11 +1319,11 @@ AB605218 | wbJYN_06-1 | 3b.JPN.wb |  |  |  |  |  | 3b
 EU495190 | TLS39 | 3b.FRA.hum |  |  | 3b |  |  | 
 EU495109 | TLS39 | 3b.FRA.hum |  |  |  | 3b |  | 
 EU495230 | TLS39 | 3b.FRA.hum |  |  |  |  |  | 3b
-JQ807479 | Bugewitz / WS03-09 | 3b.DEU.MV,Ovp.wb.FLI.2009 |  | 3b |  |  |  | 
-JQ807478 | Bugewitz / WS03-09 | 3b.DEU.MV,Ovp.wb.FLI.2009 |  |  | 3b |  |  | 
-JQ807477 | Bugewitz / WS03-09 | 3b.DEU.MV,Ovp.wb.FLI.2009 |  |  |  | 3b |  | 
-JQ807480 | Bugewitz / WS03-09 | 3b.DEU.MV,Ovp.wb.FLI.2009 |  |  |  |  | 3b | 
-HE797855 | Bugewitz / WS03-09 | 3b.DEU.MV,Ovp.wb.FLI.2009 |  |  |  |  |  | 3b
+JQ807479 | Bugewitz / WS03-09 | 3b.DEU.MV, Ovp.wb.FLI.2009 |  | 3b |  |  |  | 
+JQ807478 | Bugewitz / WS03-09 | 3b.DEU.MV, Ovp.wb.FLI.2009 |  |  | 3b |  |  | 
+JQ807477 | Bugewitz / WS03-09 | 3b.DEU.MV, Ovp.wb.FLI.2009 |  |  |  | 3b |  | 
+JQ807480 | Bugewitz / WS03-09 | 3b.DEU.MV, Ovp.wb.FLI.2009 |  |  |  |  | 3b | 
+HE797855 | Bugewitz / WS03-09 | 3b.DEU.MV, Ovp.wb.FLI.2009 |  |  |  |  |  | 3b
 AF296165 | TW12SW | 3d.CHN.TWN.pig(*) |  |  |  |  |  | 3d
 AF296166 | TW13SW | 3d.CHN.TWN.pig(*) |  |  |  |  |  | 3d
 AF296167 | TW3SW | 3d.CHN.TWN.pig(*) |  |  |  |  |  | 3d
