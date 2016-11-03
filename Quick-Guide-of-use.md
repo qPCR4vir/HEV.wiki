@@ -16,6 +16,7 @@ You will need to insert your sequences in the HEV alignment, and analyze it with
 7.	Open it in analysis mode.
 
 ## Classify your sequences (genotype, subtype)
+
 8.	Select in the sheet “Regions” of “HEVsubtypingMEGAut.xlsx” the name of the genomic region you want to analyze.  If you want to analyze some other region you can “manually” enter into the corresponding cells the position of beginning and end. This usually are the beginning and end of your sequences in the alignment (for which you can use [the macro `SelectThisSeqRegion`](https://github.com/qPCR4vir/HEV/wiki/Select-This-Seq-Region---Macro)), but possible an interior region of yours choice (always without primers sequences). This will apply a filter in the sheet “Seq-class”. Optionally apply any other filter to the sequences.  
 9.	Select and copy the entire column headed “Selected” and paste it into a new text file (recommended end of the file name “*.select.group file.grp.txt”)
 10.	Call the “Data/Select & Edit Taxa-Groups” dialog of the MEGA5 Data Explorer, unselect “All” sequences, Import Groups from the group file, add yours sequences into the group “Selected” and check this entire group.
@@ -31,9 +32,10 @@ Update the “HEVsubtypingMEGAut.xlsx” file
 19.	Additionally fill in columns CE (organism) to CM (note) with information to be use during sequence submission  
 
 ## Prepare subalignment with new sequences to submit to GenBank or EMBL.
+
 20.	In MEGA select FJ705359 and the sequences that you with to submit.
 21.	Export it in NEXUS format
-22.	Organise and/or filter the items to made possible to copy the information about the sequences to submit from the columns CD (“Seq_ID”) to CT (“subtype”) of the “Seq-class” sheet of the “Seq clas - MEGA aut. 25.xlsx”
+22.	Organise and/or filter the items to made possible to copy the information about the sequences to submit from the last columns (“Seq_ID”) to (“name”) of the “Seq-class” sheet of the “HEVsubtypingMEGAut.xlsx”
 23.	Paste that in a text document. Include at beginning the headers of the copied columns (copy/paste too) and the corresponding information for FJ705359. Save this file to be use to import Source Modifiers for an alignment in Sequin.
 24.	Scheck you have the file Feature accFJ705359.txt. It has the content of the “Feature_accFJ705359” region of the “Feature” sheet of the “Seq clas - MEGA aut. 25.xlsx”(saved as text file) (http://www.ncbi.nlm.nih.gov/Sequin/table.html#Table)
 
