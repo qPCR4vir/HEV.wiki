@@ -38,7 +38,7 @@ Update the “HEVsubtypingMEGAut.xlsx” file
 24.	Scheck you have the file Feature accFJ705359.txt. It has the content of the “Feature_accFJ705359” region of the “Feature” sheet of the “Seq clas - MEGA aut. 25.xlsx”(saved as text file) (http://www.ncbi.nlm.nih.gov/Sequin/table.html#Table)
 
 ##Use of Sequin
-Scheck you has downloaded and installed Sequin. (from NCBI). Run it.
+Scheck you has downloaded and installed [Sequin. (from NCBI)](http://www.ncbi.nlm.nih.gov/Sequin/download/seq_download.html). Run it.
 
 25.	Select  DB for submission:  GenBank (you can by a new load change to EMBL)
 26.	Start New Submission
