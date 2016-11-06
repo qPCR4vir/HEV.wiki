@@ -4,6 +4,8 @@
 
 [Classify sequences](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use#classify-your-sequences-genotype-subtype)
 
+[Submit to GenBank](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use#prepare-subalignment-with-new-sequences-to-submit-to-genbank-or-embl)
+
 # [Alignment]()
 # [Auxiliary workbook description](https://github.com/qPCR4vir/HEV/wiki/HEVsubtypingMEGAut)
  [Genomic regions](https://github.com/qPCR4vir/HEV/wiki/Genomic-regions-management.)
