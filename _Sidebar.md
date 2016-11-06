@@ -1,6 +1,7 @@
 # [Home](https://github.com/qPCR4vir/HEV/wiki)
 # [Quick Guide of use](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use)
 ### [Add sequences] (https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use#add-yours-sequences-to-the-alignment)
+### [Classify sequences](https://github.com/qPCR4vir/HEV/wiki/Quick-Guide-of-use#classify-your-sequences-genotype-subtype)
 
 ## [alignment]()
 ## [auxiliary workbook](https://github.com/qPCR4vir/HEV/wiki/HEVsubtypingMEGAut)
