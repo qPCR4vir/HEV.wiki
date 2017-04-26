@@ -1,4 +1,4 @@
-#Classifying HEV sequences with “HEVsubtypingMEGAut.xlsx”. 
+# Classifying HEV sequences with “HEVsubtypingMEGAut.xlsx”. 
 
 ... and submitting it to GenBank/EMBL.
 
@@ -6,7 +6,7 @@ This guide helps you to classify HEV sequences, and optionally submit it to GenB
 
 You will need to insert your sequences in the HEV alignment, and analyze it with MEGA. In MEGA you will need to select the proper region and the “reference” sequences that will help you classified your sequences. In MEGA5 or MEGA6 you can use group files to group sequences and to select some and unselect others, prior an analysis that use this groups. You can also use group files as a way to quickly group or etiquette sequences in a tree windows. You can create these group files using “HEVsubtypingMEGAut.xlsx”. From this Excel file you can filter the sequences you wish to use in each analysis based on many criteria, such as the genomic region, classification, host, geographical region, etc. This file can help you too propagate the features of the HEV genome into yours sequences to build a submission to GenBank or EMBL.
 
-##Add yours sequences to the alignment.
+## Add yours sequences to the alignment.
 1.	Select in MEGA5(6) in the HEV alignment a reference sequence you expect to be similar to yours, being longer. Make a Copy of it (duplicate it). We routinely use FJ705359 (wbGER27).
 2.	Import your sequences next (below) to the duplicate sequence.
 3.	Automatically align with the duplicate reference sequence, selecting the option “Keep Predefined Gaps” (you may need to do pair wise only alignment).
