@@ -46,10 +46,10 @@ Check you has downloaded and installed [Sequin. (from NCBI)](http://www.ncbi.nlm
 26.	Start New Submission
 27.	Fill in submission information or File->Import the submitter Info from an select a previously exported file (txt file but with ASN.1 content) and edit to adapt to a new submission. Next Form >>
 28.	Select Normal submission. Next >>
-29.	Select Phylogenetic Study. Now you can select format NEXUS (Using filters, MEGA5 export in NEXUS format, not in FASTA. Select Original submission. Next Form >>
-30.	Import from your previously from MEGA exported subalignment. Ignore error about missing organism information. Next Form >>
+29.	In **Submission Type** select option **Phylogenetic Study**. Now you can select in **Sequence data format** option **Alignment** for format NEXUS (Using filters, MEGA5 export in NEXUS format, not in FASTA. In **Submission category** Select **Original submission**. Next Form >>
+30.	**Import Nucleotide Alignment** from your subalignment file, previously exported from MEGA in NEXUS format. Ignore error about missing organism information. Next Form >>
 31.	Select sequencing method (for direct PCR sequencing: usually Sanger dideoxy sequencing and raw sequence reads). Next Page >>
-32.	Import your Source Modifiers text file. Ignore message about some field duplication
+32.	**Import Source Modifiers** your text file. Ignore message about some field duplication
 33.	For Annotation you can select “none”, no title and Prefix title with organism name. Next Form >>
 34.	Continue to record view
 35.	Cancel “Far pointer…”
