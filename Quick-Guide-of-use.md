@@ -42,7 +42,7 @@ Update the “HEVsubtypingMEGAut.xlsx” file
 ##Use of Sequin
 Check you has downloaded and installed [Sequin. (from NCBI)](http://www.ncbi.nlm.nih.gov/Sequin/download/seq_download.html). Run it.
 
-25.	Select  DB for submission:  GenBank (you can by a new load change to EMBL)
+25.	Select  DB for submission:  GenBank (you can change to EMBL during a future reload of this data)
 26.	Start New Submission
 27.	Fill in submission information or File->Import the submitter Info from an select a previously exported file (txt file but with ASN.1 content) and edit to adapt to a new submission. Next Form >>
 28.	Select Normal submission. Next >>
