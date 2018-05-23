@@ -33,8 +33,8 @@ Update the “HEVsubtypingMEGAut.xlsx” file
 
 ## Prepare subalignment with new sequences to submit to GenBank or EMBL.
 
-20.	In MEGA select FJ705359 and the sequences that you want to submit (visualize all letter not "nonconsensus" only).
-21.	Export it in NEXUS format
+20.	In MEGA (from the **Sequence Data Explorer** NOT the **Alignment Explorer**) select FJ705359 and the sequences you want to submit (visualize all letter not only "non consensus").
+21.	Export it in NEXUS format (menu Data/Export Data...)
 22.	In “HEVsubtypingMEGAut.xlsx” Organize and/or filter the items to made possible to copy the information about the sequences to submit plus FJ705359 from the last columns (“Seq_ID”) to (“name”) of the “Seq-class” sheet
 23.	Paste that in a text document. Include at beginning the headers of the copied columns (copy/paste too) and the corresponding information for FJ705359. Save this file to be use to import Source Modifiers for an alignment in Sequin.
 24.	Check you have the file Feature accFJ705359.txt. It has the content of the “Feature_accFJ705359” region of the “Feature” sheet of the “HEVsubtypingMEGAut.xlsx”(saved as text file) (http://www.ncbi.nlm.nih.gov/Sequin/table.html#Table)
