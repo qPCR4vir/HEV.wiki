@@ -9,7 +9,7 @@ Led assume you want to subtype some HEV sequences. All you have is a list of the
 
 Launch gui.py. 
 
-![HEV gui.py](https://github.com/qPCR4vir/HEV/blob/master/data/python/HEV.gui.py.png)
+![HEV gui.py](https://github.com/qPCR4vir/HEV/blob/master/python/HEV.gui.py.png)
 
 You will be presented with a window with three columns for IDs where you can cut, copy, paste, delete or edit IDs as you wish. At the top of each list you find a **Load** button that will ask for a file with ID and will ADD the ID to the list. At the bottom of each column you have three buttons: **clear**, **save**, and **get**. 
 - **clear** will ... clear the list. 
