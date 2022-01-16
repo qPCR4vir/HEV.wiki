@@ -14,5 +14,4 @@
 
  [Strain data](https://github.com/qPCR4vir/HEV/wiki/Data)
 
-
 # [Fast genotyping](https://github.com/qPCR4vir/HEV/wiki/Recommended-links#for-fast-genotyping)
